@@ -11,7 +11,7 @@ body {
     line-height: 1.6;
 }
 
-/* Navigation */
+/*  navigation  */
 .navbar {
     background-color: #000;
     border-bottom: 2px solid #DC143C;
@@ -55,7 +55,7 @@ body {
     color: #DC143C;
 }
 
-/* Hero Section */
+/*  hero  */
 .hero {
     background: linear-gradient(135deg, #1a0000 0%, #0a0a0a 100%);
     padding: 120px 20px;
@@ -108,7 +108,7 @@ body {
     flex-wrap: wrap;
 }
 
-/* Buttons */
+/*  buttons  */
 .btn {
     background-color: #DC143C;
     color: white;
@@ -157,7 +157,7 @@ body {
     padding: 15px;
 }
 
-/* Info Section */
+/*  information  */
 .info {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -182,7 +182,7 @@ body {
     color: #999;
 }
 
-/* Artists Section */
+/*  artists  */
 .artists {
     padding: 40px 20px;
     max-width: 1200px;
@@ -223,7 +223,7 @@ body {
     color: #999;
 }
 
-/* Header */
+/*  header  */
 .header {
     background-color: #1a1a1a;
     padding: 60px 20px;
@@ -242,7 +242,7 @@ body {
     font-size: 18px;
 }
 
-/* Filter Buttons */
+/*  filter buttons  */
 .filter {
     text-align: center;
     padding: 30px 20px;
@@ -267,7 +267,7 @@ body {
     color: white;
 }
 
-/* Lineup */
+/*  lineup  */
 .lineup {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -299,7 +299,7 @@ body {
     color: #999;
 }
 
-/* Schedule Table */
+/*  schedule table  */
 .schedule-table {
     width: 100%;
     max-width: 1200px;
@@ -326,7 +326,7 @@ body {
     background-color: #2a0000;
 }
 
-/* Tickets Container */
+/*  tickets  */
 .tickets-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -384,7 +384,7 @@ body {
     font-weight: bold;
 }
 
-/* Booking Form */
+/*  booking form  */
 .booking-form {
     background-color: #1a1a1a;
     padding: 40px 20px;
@@ -442,7 +442,7 @@ body {
     background-color: #8B0000;
 }
 
-/* Success Message */
+/*  success message  */
 .success {
     background-color: #1a3a1a;
     border: 2px solid #4CAF50;
@@ -462,7 +462,7 @@ body {
     margin-bottom: 20px;
 }
 
-/* Festival Info Section */
+/*  festival info  */
 .festival-info {
     background-color: #000;
     padding: 60px 20px;
@@ -511,7 +511,7 @@ body {
     font-size: 14px;
 }
 
-/* Headliners Section */
+/*  headliners  */
 .headliners {
     padding: 60px 20px;
     background-color: #0a0a0a;
@@ -599,7 +599,7 @@ body {
     color: #8B0000;
 }
 
-/*  Why Attend  */
+/*  extra information  */
 .why-attend {
     padding: 60px 20px;
     background-color: #000;
@@ -641,7 +641,7 @@ body {
     color: #999;
 }
 
-/*  CTA Section  */
+/*  call to action  */
 .cta-section {
     background: linear-gradient(135deg, #1a0000 0%, #0a0a0a 100%);
     padding: 80px 20px;
@@ -661,7 +661,7 @@ body {
     margin-bottom: 30px;
 }
 
-/*  Page Header  */
+/*  page header  */
 .page-header {
     background-color: #1a1a1a;
     padding: 80px 20px;
@@ -680,7 +680,7 @@ body {
     font-size: 18px;
 }
 
-/*  Filter Section  */
+/*  filter  */
 .filter-section {
     background-color: #000;
     padding: 40px 20px;
@@ -725,7 +725,7 @@ body {
     color: white;
 }
 
-/*  Lineup Containers  */
+/*  lineup containers  */
 .artists-section {
     padding: 60px 20px;
     background-color: #0a0a0a;
@@ -791,7 +791,7 @@ body {
     letter-spacing: 1px;
 }
 
-/*  Schedule  */
+/*  schedule  */
 .schedule-section {
     padding: 60px 20px;
     background-color: #0a0a0a;
@@ -844,7 +844,7 @@ body {
     background-color: #2a0000;
 }
 
-/*  Ticket Options  */
+/*  ticket options  */
 .ticket-options-section {
     padding: 60px 20px;
     background-color: #0a0a0a;
@@ -929,7 +929,7 @@ body {
     margin-right: 10px;
 }
 
-/*  Booking  */
+/*  booking  */
 .booking-section {
     padding: 60px 20px;
     background-color: #000;
@@ -990,7 +990,7 @@ body {
     margin-right: 10px;
 }
 
-/* Success Container */
+/*  success container  */
 .success-container {
     background-color: #1a3a1a;
     border: 2px solid #4CAF50;
@@ -1039,7 +1039,7 @@ body {
     margin-bottom: 20px;
 }
 
-/* Footer */
+/*  footer  */
 .footer {
     background-color: #000;
     border-top: 1px solid #333;
@@ -1095,7 +1095,7 @@ body {
     font-size: 14px;
 }
 
-/* Resizing */
+/*  resizing  */
 @media (max-width: 768px) {
     .navbar {
         flex-direction: column;
