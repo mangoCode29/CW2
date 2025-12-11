@@ -1,15 +1,173 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tickets - MetalFest 2025</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
 <body>
-    <head>
-        <link rel="stylesheet" href="style.css">
-        <script src="functionality.js"></script>
-    <title>MusicFest 2025 - Tickets</title>
-    </head>
 
-    <h1>MusicFest 2025 - Tickets</h1>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">☠ METALFEST ☠</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="lineup.html">Lineup</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="tickets.html" class="active">Tickets</a></li>
+            </ul>
+        </div>
+    </nav>
 
-    <p>Here are the ticket prices for MusicFest 2025!</p>
+    <!-- Tickets -->
+    <section class="ticket-options-section">
+        <div class="section-header">
+            <h2>CHOOSE YOUR EXPERIENCE</h2>
+            <p>SELECT HOW HARDCORE YOU ARE</p>
+        </div>
+        <div class="tickets-grid">
+            <div class="ticket-option">
+                <div class="ticket-header">
+                    <h3>I LIKE METAL TICKET<br>(GENERAL ADMISSION)</h3>
+                    <p class="price">£100</p>
+                </div>
+                <ul class="features-list">
+                    <li>Access to all 4 stages</li>
+                    <li>Entry to Metal Market</li>
+                    <li>Standard wristband</li>
+                </ul>
+            </div>
 
-    <a href="index.html">Main Page</a>
+            <div class="ticket-option featured">
+                <div class="popular-badge">MOST POPULAR</div>
+                <div class="ticket-header">
+                    <h3>I LOVE METAL TICKET<br>(VIP EXPERIENCE)</h3>
+                    <p class="price">£300</p>
+                </div>
+                <ul class="features-list">
+                    <li>Express Entry Lane</li>
+                    <li>VIP Lounge + VIP Bar Access</li>
+                    <li>Reserved Seating Area</li>
+                    <li>VIP Wristband</li>
+                    <li>Previous Bonuses</li>
+                </ul>
+            </div>
+
+            <div class="ticket-option">
+                <div class="ticket-header">
+                    <h3>SACRIFICIAL TICKET<br>(ALL-ACCESS PASS)</h3>
+                    <p class="price">£666</p>
+                </div>
+                <ul class="features-list">
+                    <li>Near Instant Access</li>
+                    <li>Backstage Access</li>
+                    <li>Artist Meet & Greet</li>
+                    <li>Free Food & Drinks (ALL VENUES)</li>
+                    <li>Free Parking + ELITE Seating</li>
+                    <li>Free Premium Merchandise</li>
+                    <li>ELITE Wristband</li>
+                    <li>ALL Other Bonuses</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="booking-section">
+        <div class="booking-wrapper">
+            <div class="booking-form-container">
+                <h2>COMPLETE YOUR BOOKING</h2>
+                <form id="form" onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" placeholder="your@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" placeholder="+1 (555) 123-4567" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ticket-type">Ticket Type *</label>
+                        <select id="ticket-type" required>
+                            <option value="">Select a ticket type</option>
+                            <option value="general">General Admission (£100)</option>
+                            <option value="vip">VIP Experience (£300)</option>
+                            <option value="premium">All-Access Pass (£666)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="quantity">Quantity *</label>
+                        <input type="number" id="quantity" placeholder="MAXIMUM 10" min="1" max="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="terms">
+                            <input type="checkbox" id="terms" required>
+                            I agree to the terms and conditions
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">CONFIRM BOOKING</button>
+                </form>
+            </div>
+
+            <div id="success" class="success-container" style="display:none;">
+                <div class="success-content">
+                    <div class="success-icon">✓</div>
+                    <h2>BOOKING CONFIRMED</h2>
+                    <p class="success-message">Your tickets have been reserved!</p>
+                    <div class="confirmation-details">
+                        <p><strong>Confirmation Email:</strong> <span id="confirm-email"></span></p>
+                        <p><strong>Ticket Type:</strong> <span id="confirm-type"></span></p>
+                        <p><strong>Quantity:</strong> <span id="confirm-qty"></span></p>
+                    </div>
+                    <p class="success-note">Check your email for ticket details and payment instructions</p>
+                    <button onclick="resetForm()" class="btn btn-primary">BOOK MORE TICKETS</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>METALFEST 2025</h4>
+                <p>The ultimate gathering for metalheads worldwide</p>
+            </div>
+            <div class="footer-section">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="lineup.html">Lineup</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="tickets.html">Tickets</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>FOLLOW US</h4>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 METALFEST. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
 </body>
 </html>
