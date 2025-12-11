@@ -1,4 +1,4 @@
-// Artist Data with more details
+// artists data with more details
 const artists = [
     { name: "METALLICA", genre: "Heavy Metal", day: "friday", description: "Heavy textures, memorable solos" },
     { name: "ALICE IN CHAINS", genre: "Grunge Metal", day: "saturday", description: "Operatic vocals with gritty guitars" },
@@ -11,7 +11,7 @@ const artists = [
     { name: "KORN", genre: "Nu Metal", day: "sunday", description: "Cathartic vocals, raw and aggressive" }
 ];
 
-// Schedule Data
+// schedule data
 const scheduleData = [
     { time: "19:30", artist: "METALLICA", stage: "War", day: "Day 1" },
     { time: "21:30", artist: "PANTERA", stage: "Pestilance", day: "Day 1" },
@@ -24,7 +24,7 @@ const scheduleData = [
     { time: "23:00", artist: "DEFTONES", stage: "Death", day: "Day 3" }
 ];
 
-// Display Lineup with Filter
+// display lineup with filter
 function displayLineup() {
     const lineup = document.getElementById('lineup');
     if (!lineup) return;
@@ -41,7 +41,7 @@ function displayLineup() {
     `).join('');
 }
 
-// Filter Artists by Day
+// filter artists by day
 function filterArtists(day) {
     const lineup = document.getElementById('lineup');
     if (!lineup) return;
@@ -62,14 +62,14 @@ function filterArtists(day) {
         </div>
     `).join('');
 
-    // Update active button
+    // updat active button
     document.querySelectorAll('.filter-btn').forEach(btn => {
         btn.classList.remove('active');
     });
     event.target.classList.add('active');
 }
 
-// Display Schedule
+// display Schedule
 function displaySchedule(day) {
     const body = document.getElementById('schedule-body');
     if (!body) return;
@@ -88,7 +88,7 @@ function displaySchedule(day) {
     `).join('');
 }
 
-// Show Day Schedule
+// show day schedule
 function showDay(day) {
     displaySchedule(day);
     document.querySelectorAll('.filter-btn').forEach(btn => {
@@ -97,7 +97,7 @@ function showDay(day) {
     event.target.classList.add('active');
 }
 
-// Submit Booking Form
+// submit booking form
 function submitForm(event) {
     event.preventDefault();
 
@@ -113,24 +113,24 @@ function submitForm(event) {
         return;
     }
 
-    // Hide form and show success
+    // hide form and show success
     document.getElementById('form').style.display = 'none';
     document.getElementById('success').style.display = 'block';
 
-    // Populate confirmation details
+    // populate confirmation details
     document.getElementById('confirm-email').textContent = email;
     document.getElementById('confirm-type').textContent = ticketType.toUpperCase();
     document.getElementById('confirm-qty').textContent = quantity;
 }
 
-// Reset Form
+// reset form
 function resetForm() {
     document.getElementById('form').reset();
     document.getElementById('form').style.display = 'block';
     document.getElementById('success').style.display = 'none';
 }
 
-// Initialize on page load
+// initialize on page load
 document.addEventListener('DOMContentLoaded', function() {
     displayLineup();
     displaySchedule('Day 1');
