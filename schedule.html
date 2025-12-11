@@ -1,15 +1,93 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule - MetalFest 2025</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
 <body>
-    <head>
-        <link rel="stylesheet" href="style.css">
-        <script src="functionality.js"></script>
-    <title>MusicFest 2025 - Schedule</title>
-    </head>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">☠ METALFEST ☠</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="lineup.html">Lineup</a></li>
+                <li><a href="schedule.html" class="active">Schedule</a></li>
+                <li><a href="tickets.html">Tickets</a></li>
+            </ul>
+        </div>
+    </nav>
 
-    <h1>MusicFest 2025 - Schedule</h1>
 
-    <p>This is the schedule for MusicFest 2025!</p>
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>FESTIVAL SCHEDULE</h1>
+        <p>Plan your weekend of metal</p>
+    </section>
 
-    <a href="index.html">Main Page</a>
+    <!-- Day Filter -->
+    <section class="filter-section">
+        <div class="filter-container">
+            <h3>Select Day:</h3>
+            <div class="filter-buttons-group">
+                <button class="filter-btn active" onclick="showDay('Day 1')">Day 1 - Friday</button>
+                <button class="filter-btn" onclick="showDay('Day 2')">Day 2 - Saturday</button>
+                <button class="filter-btn" onclick="showDay('Day 3')">Day 3 - Sunday</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Table -->
+    <section class="schedule-section">
+        <div class="schedule-container">
+            <table class="schedule-table">
+                <thead>
+                    <tr>
+                        <th class="time-col">TIME</th>
+                        <th class="artist-col">ARTIST</th>
+                        <th class="stage-col">STAGE</th>
+                    </tr>
+                </thead>
+                <tbody id="schedule-body">
+                    <!-- Schedule rows will be loaded here -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>METALFEST 2025</h4>
+                <p>The ultimate gathering for metalheads worldwide</p>
+            </div>
+            <div class="footer-section">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="lineup.html">Lineup</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="tickets.html">Tickets</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>FOLLOW US</h4>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 METALFEST. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <script src="test3script.js"></script>
 </body>
 </html>
